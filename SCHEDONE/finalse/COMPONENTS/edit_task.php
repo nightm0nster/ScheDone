@@ -11,7 +11,7 @@ if (isset($_GET['id'])) {
     }
 
     // Get the task 'id' from the query parameters
-    $id = $_GET['id'];
+    $id = (int) $_GET['id'];
 
     // Prepare and execute a SQL query to fetch a task with the specified 'id'
     $sql = "SELECT * FROM tasks WHERE ID = $id";
